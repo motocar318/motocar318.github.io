@@ -4,4 +4,4 @@
 
 ## 愛車入庫
 
-車行與客人使用的網站在 `aiche/`，網址 https://aa850506.github.io/motocar/aiche/ 。上線步驟見 `aiche/SETUP.md`。
+車行與客人使用的網站在 `aiche/`，網址 https://motocar318.github.io/aiche/ 。上線步驟見 `aiche/SETUP.md`。

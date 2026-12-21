@@ -1,6 +1,6 @@
 # 愛車入庫 上線教學
 
-網址：`https://aa850506.github.io/motocar/aiche/`
+網址：`https://motocar318.github.io/aiche/`
 
 網站分成三部分：
 
@@ -48,7 +48,7 @@ window.AICHE_CONFIG = {
 ## 第 4 步：設定老闆登入
 
 1. 左邊 **Authentication → URL Configuration**：
-   - **Site URL** 填 `https://aa850506.github.io/motocar/aiche/`
+   - **Site URL** 填 `https://motocar318.github.io/aiche/`
    - **Redirect URLs** 也加入同一個網址。
 2. **Email 驗證碼登入**（預設就開著）：到 **Authentication → Emails（Email Templates）→ Magic Link**，在信件內容裡加一行 `驗證碼：{{ .Token }}`，老闆就能收到 6 位數驗證碼。
    - Supabase 內建的寄信服務每小時只能寄幾封，正式上線前建議在 **Authentication → SMTP Settings** 接上自己的寄信服務（例如 Resend、Gmail SMTP）。
@@ -78,7 +78,7 @@ window.AICHE_CONFIG = {
 
 ## 第 7 步：測試
 
-1. 打開 `https://aa850506.github.io/motocar/aiche/`，頁尾不再出現「示範模式」字樣就代表接上了。
+1. 打開 `https://motocar318.github.io/aiche/`，頁尾不再出現「示範模式」字樣就代表接上了。
 2. 客人版：點一間店 → 留下需求或預約。
 3. 老闆版：我的店家 → 登入 → 搜尋店名開通 → 看到預約。
 4. AI 估車：拍 6 張照送出，看估價結果。
