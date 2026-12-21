@@ -177,7 +177,7 @@ body.locked main,body.locked nav,body.locked header{visibility:hidden}
  <button data-p="pSet" aria-current="false"><span>⚙️</span>設定</button>
 </nav>
 <script>
-const REPO='aa850506/motocar',BRANCH='main';
+const REPO='motocar318/motocar318.github.io',BRANCH='main';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
 
