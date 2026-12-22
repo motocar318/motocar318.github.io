@@ -1,5 +1,564 @@
 [
  {
+  "id": "mtq-5239",
+  "title": "2014 光陽 KYMCO ROMEO 125 黑",
+  "brand": "光陽 KYMCO",
+  "model": "ROMEO 125",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2014,
+  "mileage": 30891,
+  "cc": "125 cc",
+  "color": "黑",
+  "price": 30000,
+  "status": "在售",
+  "desc": "2014 年的 ROMEO 125，里程 30,891 公里。復古造型的羅密歐 125，座墊寬、車身穩，價格實在，日常代步很划算。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "復古造型",
+   "座墊寬敞",
+   "價格實在"
+  ],
+  "tags": [
+   "羅密歐",
+   "ROMEO",
+   "復古"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2014 KYMCO ROMEO 125 black",
+    "brand": "KYMCO",
+    "model": "ROMEO 125",
+    "color": "black",
+    "desc": "2014 KYMCO ROMEO 125, 30,891 km. The retro-styled ROMEO 125 has a wide seat and a steady ride, and at this price it is a very sensible daily runabout. Every photo of the bike is here; you are welcome to visit the shop for a look and a test ride.",
+    "highlights": [
+     "Retro styling",
+     "Roomy seat",
+     "Great value"
+    ]
+   },
+   "vi": {
+    "title": "KYMCO ROMEO 125 đen 2014",
+    "brand": "KYMCO",
+    "model": "ROMEO 125",
+    "color": "đen",
+    "desc": "KYMCO ROMEO 125 năm 2014, đã đi 30.891 km. ROMEO 125 kiểu dáng cổ điển, yên rộng, xe chạy đầm, giá hợp lý, đi lại hằng ngày rất đáng tiền. Toàn bộ ảnh xe đều ở đây, mời bạn đến cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Kiểu dáng cổ điển",
+     "Yên rộng rãi",
+     "Giá hợp lý"
+    ]
+   }
+  },
+  "photos": [
+   "photos/mtq-5239/1.jpg",
+   "photos/mtq-5239/2.jpg",
+   "photos/mtq-5239/3.jpg",
+   "photos/mtq-5239/4.jpg",
+   "photos/mtq-5239/5.jpg",
+   "photos/mtq-5239/6.jpg",
+   "photos/mtq-5239/7.jpg",
+   "photos/mtq-5239/8.jpg"
+  ],
+  "createdAt": 1797905250389
+ },
+ {
+  "id": "mwx-6016",
+  "title": "2019 三陽 SYM DRG BT 158 ABS 銀灰",
+  "brand": "三陽 SYM",
+  "model": "DRG BT 158 ABS",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2019,
+  "mileage": 20525,
+  "cc": "158 cc",
+  "color": "銀灰",
+  "price": 58000,
+  "status": "在售",
+  "desc": "2019 年的 DRG BT 158 ABS，里程 20,525 公里。三陽旗艦運動速克達 DRG 158，有 ABS，動力充沛、造型帥氣，騎起來很有感。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "ABS",
+   "158cc 大排氣量",
+   "運動化造型"
+  ],
+  "tags": [
+   "DRG",
+   "龍",
+   "158"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2019 SYM DRG BT 158 ABS silver-grey",
+    "brand": "SYM",
+    "model": "DRG BT 158 ABS",
+    "color": "silver-grey",
+    "desc": "2019 SYM DRG BT 158 ABS, 20,525 km. SYM's flagship sport scooter DRG 158 with ABS — strong power, sharp looks and a fun ride. Every photo of the bike is here; you are welcome to visit the shop for a look and a test ride.",
+    "highlights": [
+     "ABS",
+     "158cc engine",
+     "Sporty styling"
+    ]
+   },
+   "vi": {
+    "title": "SYM DRG BT 158 ABS bạc xám 2019",
+    "brand": "SYM",
+    "model": "DRG BT 158 ABS",
+    "color": "bạc xám",
+    "desc": "SYM DRG BT 158 ABS năm 2019, đã đi 20.525 km. DRG 158 là mẫu tay ga thể thao chủ lực của SYM, có ABS, máy khỏe, dáng đẹp, chạy rất phấn khích. Toàn bộ ảnh xe đều ở đây, mời bạn đến cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Có ABS",
+     "Máy 158cc",
+     "Dáng thể thao"
+    ]
+   }
+  },
+  "photos": [
+   "photos/mwx-6016/1.jpg",
+   "photos/mwx-6016/2.jpg",
+   "photos/mwx-6016/3.jpg",
+   "photos/mwx-6016/4.jpg",
+   "photos/mwx-6016/5.jpg",
+   "photos/mwx-6016/6.jpg",
+   "photos/mwx-6016/7.jpg",
+   "photos/mwx-6016/8.jpg"
+  ],
+  "createdAt": 1797905250390
+ },
+ {
+  "id": "npf-6953",
+  "title": "2022 三陽 SYM Fiddle LT 115 白",
+  "brand": "三陽 SYM",
+  "model": "Fiddle LT 115",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2022,
+  "mileage": 21637,
+  "cc": "115 cc",
+  "color": "白",
+  "price": 36000,
+  "status": "在售",
+  "desc": "2022 年 7 月出廠的 Fiddle LT 115，里程 21,637 公里。可愛復古的 Fiddle LT 115，車身輕巧、好停好騎，女生或新手都容易上手。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "2022 年式",
+   "車身輕巧",
+   "新手友善"
+  ],
+  "tags": [
+   "Fiddle",
+   "小小兵",
+   "復古"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2022 SYM Fiddle LT 115 white",
+    "brand": "SYM",
+    "model": "Fiddle LT 115",
+    "color": "white",
+    "desc": "July 2022 SYM Fiddle LT 115, 21,637 km. The cute retro Fiddle LT 115 is light, easy to park and easy to ride — great for women and new riders. Every photo of the bike is here; you are welcome to visit the shop for a look and a test ride.",
+    "highlights": [
+     "2022 model",
+     "Light body",
+     "Beginner-friendly"
+    ]
+   },
+   "vi": {
+    "title": "SYM Fiddle LT 115 trắng 2022",
+    "brand": "SYM",
+    "model": "Fiddle LT 115",
+    "color": "trắng",
+    "desc": "SYM Fiddle LT 115 sản xuất tháng 7/2022, đã đi 21.637 km. Fiddle LT 115 dễ thương phong cách cổ điển, xe nhẹ, dễ đậu dễ chạy, nữ giới hay người mới đều dễ làm quen. Toàn bộ ảnh xe đều ở đây, mời bạn đến cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Đời 2022",
+     "Xe nhẹ",
+     "Dễ cho người mới"
+    ]
+   }
+  },
+  "photos": [
+   "photos/npf-6953/1.jpg",
+   "photos/npf-6953/2.jpg",
+   "photos/npf-6953/3.jpg",
+   "photos/npf-6953/4.jpg",
+   "photos/npf-6953/5.jpg",
+   "photos/npf-6953/6.jpg",
+   "photos/npf-6953/7.jpg",
+   "photos/npf-6953/8.jpg"
+  ],
+  "createdAt": 1797905250391
+ },
+ {
+  "id": "npr-8538",
+  "title": "2023 光陽 KYMCO NICE 100 白",
+  "brand": "光陽 KYMCO",
+  "model": "NICE 100",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2023,
+  "mileage": 21478,
+  "cc": "100 cc",
+  "color": "白",
+  "price": 32000,
+  "status": "在售",
+  "desc": "2023 年 4 月出廠的 NICE 100，里程 21,478 公里。輕巧省油的 NICE 100，車身好控制，買菜通勤都方便。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "2023 年式",
+   "省油好騎",
+   "車身輕巧"
+  ],
+  "tags": [
+   "NICE",
+   "小車",
+   "省油"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2023 KYMCO NICE 100 white",
+    "brand": "KYMCO",
+    "model": "NICE 100",
+    "color": "white",
+    "desc": "April 2023 KYMCO NICE 100, 21,478 km. The light, economical NICE 100 is easy to handle — handy for errands and commuting. Every photo of the bike is here; you are welcome to visit the shop for a look and a test ride.",
+    "highlights": [
+     "2023 model",
+     "Economical",
+     "Light and easy"
+    ]
+   },
+   "vi": {
+    "title": "KYMCO NICE 100 trắng 2023",
+    "brand": "KYMCO",
+    "model": "NICE 100",
+    "color": "trắng",
+    "desc": "KYMCO NICE 100 sản xuất tháng 4/2023, đã đi 21.478 km. NICE 100 nhẹ nhàng, tiết kiệm xăng, dễ điều khiển, đi chợ hay đi làm đều tiện. Toàn bộ ảnh xe đều ở đây, mời bạn đến cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Đời 2023",
+     "Tiết kiệm xăng",
+     "Xe nhẹ dễ chạy"
+    ]
+   }
+  },
+  "photos": [
+   "photos/npr-8538/1.jpg",
+   "photos/npr-8538/2.jpg",
+   "photos/npr-8538/3.jpg",
+   "photos/npr-8538/4.jpg",
+   "photos/npr-8538/5.jpg",
+   "photos/npr-8538/6.jpg",
+   "photos/npr-8538/7.jpg",
+   "photos/npr-8538/8.jpg"
+  ],
+  "createdAt": 1797905250392
+ },
+ {
+  "id": "mxb-2193",
+  "title": "2019 光陽 KYMCO Racing S 150 藍黑",
+  "brand": "光陽 KYMCO",
+  "model": "Racing S 150",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2019,
+  "mileage": 22674,
+  "cc": "150 cc",
+  "color": "藍黑",
+  "price": 38000,
+  "status": "在售",
+  "desc": "2019 年的 Racing S 150，里程 22,674 公里。雷霆 S 150，運動化車架加上 150cc 動力，加速有力，藍黑配色很搶眼。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "150cc",
+   "運動化操控",
+   "藍黑配色"
+  ],
+  "tags": [
+   "雷霆S",
+   "Racing S",
+   "雷霆"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2019 KYMCO Racing S 150 blue & black",
+    "brand": "KYMCO",
+    "model": "Racing S 150",
+    "color": "blue & black",
+    "desc": "2019 KYMCO Racing S 150, 22,674 km. Racing S 150: a sporty chassis with a 150cc engine, punchy acceleration and an eye-catching blue-and-black finish. Every photo of the bike is here; you are welcome to visit the shop for a look and a test ride.",
+    "highlights": [
+     "150cc engine",
+     "Sporty handling",
+     "Blue & black"
+    ]
+   },
+   "vi": {
+    "title": "KYMCO Racing S 150 xanh phối đen 2019",
+    "brand": "KYMCO",
+    "model": "Racing S 150",
+    "color": "xanh phối đen",
+    "desc": "KYMCO Racing S 150 năm 2019, đã đi 22.674 km. Racing S 150 khung thể thao cùng máy 150cc, tăng tốc mạnh, màu xanh phối đen rất nổi bật. Toàn bộ ảnh xe đều ở đây, mời bạn đến cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Máy 150cc",
+     "Lái thể thao",
+     "Màu xanh phối đen"
+    ]
+   }
+  },
+  "photos": [
+   "photos/mxb-2193/1.jpg",
+   "photos/mxb-2193/2.jpg",
+   "photos/mxb-2193/3.jpg",
+   "photos/mxb-2193/4.jpg",
+   "photos/mxb-2193/5.jpg",
+   "photos/mxb-2193/6.jpg",
+   "photos/mxb-2193/7.jpg",
+   "photos/mxb-2193/8.jpg"
+  ],
+  "createdAt": 1797905250393
+ },
+ {
+  "id": "nmt-1932",
+  "title": "2021 光陽 KYMCO Racing S 150 ABS 白黑",
+  "brand": "光陽 KYMCO",
+  "model": "Racing S 150 ABS",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2021,
+  "mileage": 20352,
+  "cc": "150 cc",
+  "color": "白黑",
+  "price": 40000,
+  "status": "在售",
+  "desc": "2021 年的 Racing S 150 ABS，里程 20,352 公里。雷霆 S 150 ABS 版，有 ABS，150cc 動力加速有力，白黑配色乾淨俐落。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "ABS",
+   "2021 年式",
+   "150cc"
+  ],
+  "tags": [
+   "雷霆S",
+   "Racing S",
+   "雷霆"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2021 KYMCO Racing S 150 ABS white & black",
+    "brand": "KYMCO",
+    "model": "Racing S 150 ABS",
+    "color": "white & black",
+    "desc": "2021 KYMCO Racing S 150 ABS, 20,352 km. Racing S 150 with ABS — a punchy 150cc engine and a clean white-and-black look. Every photo of the bike is here; you are welcome to visit the shop for a look and a test ride.",
+    "highlights": [
+     "ABS",
+     "2021 model",
+     "150cc engine"
+    ]
+   },
+   "vi": {
+    "title": "KYMCO Racing S 150 ABS trắng phối đen 2021",
+    "brand": "KYMCO",
+    "model": "Racing S 150 ABS",
+    "color": "trắng phối đen",
+    "desc": "KYMCO Racing S 150 ABS năm 2021, đã đi 20.352 km. Racing S 150 bản ABS, máy 150cc tăng tốc mạnh, màu trắng phối đen gọn gàng. Toàn bộ ảnh xe đều ở đây, mời bạn đến cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Có ABS",
+     "Đời 2021",
+     "Máy 150cc"
+    ]
+   }
+  },
+  "photos": [
+   "photos/nmt-1932/1.jpg",
+   "photos/nmt-1932/2.jpg",
+   "photos/nmt-1932/3.jpg",
+   "photos/nmt-1932/4.jpg",
+   "photos/nmt-1932/5.jpg",
+   "photos/nmt-1932/6.jpg",
+   "photos/nmt-1932/7.jpg",
+   "photos/nmt-1932/8.jpg"
+  ],
+  "createdAt": 1797905250394
+ },
+ {
+  "id": "nzv-9075",
+  "title": "2024 三陽 SYM JET SL+ 158 TCS 消光黑",
+  "brand": "三陽 SYM",
+  "model": "JET SL+ 158 TCS",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2024,
+  "mileage": 27796,
+  "cc": "158 cc",
+  "color": "消光黑",
+  "price": 88000,
+  "status": "在售",
+  "desc": "2024 年 9 月出廠的 JET SL+ 158 TCS，里程 27,796 公里。三陽 JET SL+ 158，有 TCS 循跡控制，158cc 動力強勁，消光黑配色很有型。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "2024 年式",
+   "TCS 循跡控制",
+   "158cc"
+  ],
+  "tags": [
+   "JET",
+   "JETSL",
+   "JET SL+",
+   "158"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2024 SYM JET SL+ 158 TCS matte black",
+    "brand": "SYM",
+    "model": "JET SL+ 158 TCS",
+    "color": "matte black",
+    "desc": "September 2024 SYM JET SL+ 158 TCS, 27,796 km. SYM JET SL+ 158 with traction control (TCS), a strong 158cc engine and a stylish matte-black finish. Every photo of the bike is here; you are welcome to visit the shop for a look and a test ride.",
+    "highlights": [
+     "2024 model",
+     "Traction control (TCS)",
+     "158cc engine"
+    ]
+   },
+   "vi": {
+    "title": "SYM JET SL+ 158 TCS đen nhám 2024",
+    "brand": "SYM",
+    "model": "JET SL+ 158 TCS",
+    "color": "đen nhám",
+    "desc": "SYM JET SL+ 158 TCS sản xuất tháng 9/2024, đã đi 27.796 km. SYM JET SL+ 158 có kiểm soát lực kéo TCS, máy 158cc mạnh mẽ, màu đen nhám rất cá tính. Toàn bộ ảnh xe đều ở đây, mời bạn đến cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Đời 2024",
+     "Kiểm soát lực kéo TCS",
+     "Máy 158cc"
+    ]
+   }
+  },
+  "photos": [
+   "photos/nzv-9075/1.jpg",
+   "photos/nzv-9075/2.jpg",
+   "photos/nzv-9075/3.jpg",
+   "photos/nzv-9075/4.jpg",
+   "photos/nzv-9075/5.jpg",
+   "photos/nzv-9075/6.jpg",
+   "photos/nzv-9075/7.jpg",
+   "photos/nzv-9075/8.jpg"
+  ],
+  "createdAt": 1797905250395
+ },
+ {
+  "id": "mxn-9088",
+  "title": "2019 PGO 摩特動力 JBUBU 125 ABS 白",
+  "brand": "PGO 摩特動力",
+  "model": "JBUBU 125 ABS",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2019,
+  "mileage": 19909,
+  "cc": "125 cc",
+  "color": "白",
+  "price": 35000,
+  "status": "在售",
+  "desc": "2019 年的 JBUBU 125 ABS，里程 19,909 公里。復古可愛的 JBUBU 125，有 ABS，車身輕巧、座高親民，女生或新手都好上手。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "ABS",
+   "復古造型",
+   "里程不到 2 萬"
+  ],
+  "tags": [
+   "JBUBU",
+   "PGO",
+   "復古"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2019 PGO JBUBU 125 ABS white",
+    "brand": "PGO",
+    "model": "JBUBU 125 ABS",
+    "color": "white",
+    "desc": "2019 PGO JBUBU 125 ABS, 19,909 km. The cute retro JBUBU 125 with ABS — light, with a friendly seat height that suits women and new riders. Every photo of the bike is here; you are welcome to visit the shop for a look and a test ride.",
+    "highlights": [
+     "ABS",
+     "Retro styling",
+     "Under 20,000 km"
+    ]
+   },
+   "vi": {
+    "title": "PGO JBUBU 125 ABS trắng 2019",
+    "brand": "PGO",
+    "model": "JBUBU 125 ABS",
+    "color": "trắng",
+    "desc": "PGO JBUBU 125 ABS năm 2019, đã đi 19.909 km. JBUBU 125 cổ điển dễ thương, có ABS, xe nhẹ, yên thấp vừa tầm, nữ giới hay người mới đều dễ điều khiển. Toàn bộ ảnh xe đều ở đây, mời bạn đến cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Có ABS",
+     "Kiểu dáng cổ điển",
+     "Chưa tới 20.000 km"
+    ]
+   }
+  },
+  "photos": [
+   "photos/mxn-9088/1.jpg",
+   "photos/mxn-9088/2.jpg",
+   "photos/mxn-9088/3.jpg",
+   "photos/mxn-9088/4.jpg",
+   "photos/mxn-9088/5.jpg",
+   "photos/mxn-9088/6.jpg",
+   "photos/mxn-9088/7.jpg",
+   "photos/mxn-9088/8.jpg"
+  ],
+  "createdAt": 1797905250396
+ },
+ {
+  "id": "nrp-8308",
+  "title": "2023 三陽 SYM DUKE 迪爵 125 藍",
+  "brand": "三陽 SYM",
+  "model": "DUKE 迪爵 125",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2023,
+  "mileage": 10909,
+  "cc": "125 cc",
+  "color": "藍",
+  "price": 36000,
+  "status": "在售",
+  "desc": "2023 年 3 月出廠的 DUKE 迪爵 125，里程 10,909 公里。三陽迪爵 125，耐用好騎的通勤車，里程才 1 萬出頭，藍色車身很亮眼。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "2023 年式",
+   "里程 1 萬出頭",
+   "耐用好騎"
+  ],
+  "tags": [
+   "迪爵",
+   "DUKE",
+   "通勤"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2023 SYM DUKE 迪爵 125 blue",
+    "brand": "SYM",
+    "model": "DUKE 迪爵 125",
+    "color": "blue",
+    "desc": "March 2023 SYM DUKE 迪爵 125, 10,909 km. SYM DUKE 125, a durable, easy commuter with only about 10,900 km and a bright blue body. Every photo of the bike is here; you are welcome to visit the shop for a look and a test ride.",
+    "highlights": [
+     "2023 model",
+     "Only 10,909 km",
+     "Durable and easy"
+    ]
+   },
+   "vi": {
+    "title": "SYM DUKE 迪爵 125 xanh dương 2023",
+    "brand": "SYM",
+    "model": "DUKE 迪爵 125",
+    "color": "xanh dương",
+    "desc": "SYM DUKE 迪爵 125 sản xuất tháng 3/2023, đã đi 10.909 km. SYM DUKE 125 bền bỉ, dễ chạy, mới đi khoảng 10.900 km, thân xe màu xanh dương rất nổi bật. Toàn bộ ảnh xe đều ở đây, mời bạn đến cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Đời 2023",
+     "Mới đi 10.909 km",
+     "Bền và dễ chạy"
+    ]
+   }
+  },
+  "photos": [
+   "photos/nrp-8308/1.jpg",
+   "photos/nrp-8308/2.jpg",
+   "photos/nrp-8308/3.jpg",
+   "photos/nrp-8308/4.jpg",
+   "photos/nrp-8308/5.jpg",
+   "photos/nrp-8308/6.jpg",
+   "photos/nrp-8308/7.jpg",
+   "photos/nrp-8308/8.jpg"
+  ],
+  "createdAt": 1797905250397
+ },
+ {
   "id": "lad-1673",
   "title": "2015 貝納利 Benelli TNT 300 紅黑",
   "brand": "貝納利 Benelli",
