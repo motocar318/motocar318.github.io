@@ -1,5 +1,254 @@
 [
  {
+  "id": "lad-1673",
+  "title": "2015 貝納利 Benelli TNT 300 紅黑",
+  "brand": "貝納利 Benelli",
+  "model": "TNT 300",
+  "category": "檔車",
+  "condition": "二手",
+  "year": 2015,
+  "mileage": 23550,
+  "cc": "300 cc",
+  "color": "紅黑",
+  "price": 25000,
+  "status": "在售",
+  "desc": "2015 年 Benelli TNT 300 街車，里程 23,550 公里。雙缸引擎聲浪好聽，紅色車架搭黑色車身，價格親民的入門大型重機。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "雙缸引擎",
+   "紅色車架",
+   "入門價格"
+  ],
+  "tags": [
+   "Benelli",
+   "貝納利",
+   "TNT",
+   "檔車",
+   "重機"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2015 Benelli TNT 300 red & black",
+    "brand": "Benelli",
+    "model": "TNT 300",
+    "color": "red & black",
+    "desc": "2015 Benelli TNT 300 naked bike, 23,550 km. A twin-cylinder with a great sound, red frame on a black body — an affordable entry into bigger bikes. Every photo of the bike is here; you are welcome to visit for a look and a test ride.",
+    "highlights": [
+     "Twin-cylinder engine",
+     "Red trellis frame",
+     "Affordable price"
+    ]
+   },
+   "vi": {
+    "title": "Benelli TNT 300 đỏ đen 2015",
+    "brand": "Benelli",
+    "model": "TNT 300",
+    "color": "đỏ đen",
+    "desc": "Benelli TNT 300 năm 2015, đã đi 23.550 km. Máy 2 xi-lanh tiếng nổ hay, khung đỏ thân đen, giá dễ tiếp cận. Ảnh xe đầy đủ ở đây, mời bạn ghé cửa hàng xem và chạy thử.",
+    "highlights": [
+     "Máy 2 xi-lanh",
+     "Khung đỏ",
+     "Giá tốt"
+    ]
+   }
+  },
+  "photos": [
+   "photos/lad-1673/1.jpg",
+   "photos/lad-1673/2.jpg",
+   "photos/lad-1673/3.jpg",
+   "photos/lad-1673/4.jpg",
+   "photos/lad-1673/5.jpg",
+   "photos/lad-1673/6.jpg"
+  ],
+  "createdAt": 1797903241026
+ },
+ {
+  "id": "mqy-8162",
+  "title": "2019 光陽 KYMCO MANY 125 白",
+  "brand": "光陽 KYMCO",
+  "model": "MANY 125 (NEW)",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2019,
+  "mileage": 18522,
+  "cc": "125 cc",
+  "color": "白",
+  "price": 46000,
+  "status": "在售",
+  "desc": "2019 年新MANY 125，里程 18,522 公里。白色車身配黑色座墊，經典復古外型，女生騎也很輕鬆。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "經典復古外型",
+   "里程 1 萬 8 千公里",
+   "車身輕巧好騎"
+  ],
+  "tags": [
+   "MANY",
+   "魅力",
+   "新MANY"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2019 KYMCO MANY 125 white",
+    "brand": "KYMCO",
+    "model": "MANY 125 (NEW)",
+    "color": "white",
+    "desc": "2019 KYMCO MANY 125 (new), 18,522 km. White body with a black seat, a classic retro look, light and easy to ride. Every photo of the bike is here; you are welcome to visit for a look and a test ride.",
+    "highlights": [
+     "Classic retro look",
+     "18,522 km",
+     "Light and easy to ride"
+    ]
+   },
+   "vi": {
+    "title": "KYMCO MANY 125 trắng 2019",
+    "brand": "KYMCO",
+    "model": "MANY 125 (NEW)",
+    "color": "trắng",
+    "desc": "KYMCO MANY 125 (mới) năm 2019, đã đi 18.522 km. Thân trắng yên đen, dáng cổ điển, nhẹ và dễ chạy. Ảnh xe đầy đủ ở đây, mời bạn ghé cửa hàng xem và chạy thử.",
+    "highlights": [
+     "Dáng cổ điển",
+     "Đã đi 18.522 km",
+     "Nhẹ, dễ chạy"
+    ]
+   }
+  },
+  "photos": [
+   "photos/mqy-8162/1.jpg",
+   "photos/mqy-8162/2.jpg",
+   "photos/mqy-8162/3.jpg",
+   "photos/mqy-8162/4.jpg",
+   "photos/mqy-8162/5.jpg",
+   "photos/mqy-8162/6.jpg",
+   "photos/mqy-8162/7.jpg",
+   "photos/mqy-8162/8.jpg"
+  ],
+  "createdAt": 1797903241027
+ },
+ {
+  "id": "ney-5078",
+  "title": "2020 光陽 KYMCO MANY 125 ABS 消光灰",
+  "brand": "光陽 KYMCO",
+  "model": "MANY 125 (NEW) ABS",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2020,
+  "mileage": 12164,
+  "cc": "125 cc",
+  "color": "消光灰",
+  "price": 48000,
+  "status": "在售",
+  "desc": "2020 年新MANY 125 ABS，里程 12,164 公里。復古圓燈造型搭配咖啡色座墊，ABS 煞車，騎起來輕巧好控制。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "ABS 防鎖死煞車",
+   "里程 1 萬 2 千公里",
+   "復古造型"
+  ],
+  "tags": [
+   "MANY",
+   "魅力",
+   "新MANY"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2020 KYMCO MANY 125 ABS matte grey",
+    "brand": "KYMCO",
+    "model": "MANY 125 (NEW) ABS",
+    "color": "matte grey",
+    "desc": "2020 KYMCO MANY 125 (new) ABS, 12,164 km. Retro round headlight with a brown seat, ABS brakes, light and easy to handle. Every photo of the bike is here; you are welcome to visit for a look and a test ride.",
+    "highlights": [
+     "ABS brakes",
+     "Only 12,164 km",
+     "Retro styling"
+    ]
+   },
+   "vi": {
+    "title": "KYMCO MANY 125 ABS xám nhám 2020",
+    "brand": "KYMCO",
+    "model": "MANY 125 (NEW) ABS",
+    "color": "xám nhám",
+    "desc": "KYMCO MANY 125 (mới) ABS năm 2020, đã đi 12.164 km. Đèn tròn cổ điển, yên màu nâu, phanh ABS, nhẹ và dễ điều khiển. Ảnh xe đầy đủ ở đây, mời bạn ghé cửa hàng xem và chạy thử.",
+    "highlights": [
+     "Phanh ABS",
+     "Mới đi 12.164 km",
+     "Kiểu dáng cổ điển"
+    ]
+   }
+  },
+  "photos": [
+   "photos/ney-5078/1.jpg",
+   "photos/ney-5078/2.jpg",
+   "photos/ney-5078/3.jpg",
+   "photos/ney-5078/4.jpg",
+   "photos/ney-5078/5.jpg",
+   "photos/ney-5078/6.jpg",
+   "photos/ney-5078/7.jpg",
+   "photos/ney-5078/8.jpg"
+  ],
+  "createdAt": 1797903241028
+ },
+ {
+  "id": "nye-1553",
+  "title": "2024 山葉 YAMAHA 勁戰6.5代 125 TCS 銀灰",
+  "brand": "山葉 YAMAHA",
+  "model": "勁戰6.5代 125 TCS",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2024,
+  "mileage": 14510,
+  "cc": "125 cc",
+  "color": "銀灰",
+  "price": 68000,
+  "status": "在售",
+  "desc": "2024 年 3 月出廠的勁戰6.5代 125，里程 14,510 公里。有 TCS 循跡控制，車況新、外型銳利，通勤代步都好騎。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "2024 年式",
+   "TCS 循跡控制",
+   "里程 1 萬多公里"
+  ],
+  "tags": [
+   "勁戰",
+   "六代半",
+   "6.5代",
+   "Cygnus"
+  ],
+  "i18n": {
+   "en": {
+    "title": "2024 YAMAHA Cygnus Gryphus (6.5 gen) 125 TCS silver-grey",
+    "brand": "YAMAHA",
+    "model": "勁戰6.5代 125 TCS",
+    "color": "silver-grey",
+    "desc": "March 2024 YAMAHA Cygnus 6.5 gen 125, 14,510 km. Traction control (TCS), nearly-new condition and a sharp look — great for commuting. Every photo of the bike is here; you are welcome to visit for a look and a test ride.",
+    "highlights": [
+     "2024 model",
+     "Traction control (TCS)",
+     "Only 14,510 km"
+    ]
+   },
+   "vi": {
+    "title": "YAMAHA Cygnus 6.5 125 TCS bạc xám 2024",
+    "brand": "YAMAHA",
+    "model": "勁戰6.5代 125 TCS",
+    "color": "bạc xám",
+    "desc": "YAMAHA Cygnus đời 6.5 125 sản xuất tháng 3/2024, đã đi 14.510 km. Có kiểm soát lực kéo TCS, xe còn mới, dáng sắc nét, đi làm hằng ngày rất hợp. Ảnh xe đầy đủ ở đây, mời bạn ghé cửa hàng xem và chạy thử.",
+    "highlights": [
+     "Đời 2024",
+     "Kiểm soát lực kéo TCS",
+     "Mới đi 14.510 km"
+    ]
+   }
+  },
+  "photos": [
+   "photos/nye-1553/1.jpg",
+   "photos/nye-1553/2.jpg",
+   "photos/nye-1553/3.jpg",
+   "photos/nye-1553/4.jpg",
+   "photos/nye-1553/5.jpg",
+   "photos/nye-1553/6.jpg",
+   "photos/nye-1553/7.jpg",
+   "photos/nye-1553/8.jpg"
+  ],
+  "createdAt": 1797903241029
+ },
+ {
   "id": "ply-7531",
   "title": "2018 光陽 KYMCO 雷霆S 150 白黑",
   "brand": "光陽 KYMCO",
