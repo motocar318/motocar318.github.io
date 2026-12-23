@@ -1,5 +1,50 @@
 [
  {
+  "id": "ply-7531",
+  "title": "2018 光陽 KYMCO 雷霆S 150 白黑",
+  "year": 2018,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/ply-7531.jpg",
+  "i18n": {
+   "en": {
+    "title": "2018 KYMCO Racing S 150 white & black"
+   },
+   "vi": {
+    "title": "KYMCO Racing S 150 trắng phối đen 2018"
+   }
+  }
+ },
+ {
+  "id": "ney-5078",
+  "title": "2020 光陽 KYMCO MANY 125 ABS 消光灰",
+  "year": 2020,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/ney-5078.jpg",
+  "i18n": {
+   "en": {
+    "title": "2020 KYMCO MANY 125 ABS matte grey"
+   },
+   "vi": {
+    "title": "KYMCO MANY 125 ABS xám nhám 2020"
+   }
+  }
+ },
+ {
+  "id": "mxb-2193",
+  "title": "2019 光陽 KYMCO Racing S 150 藍黑",
+  "year": 2019,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/mxb-2193.jpg",
+  "i18n": {
+   "en": {
+    "title": "2019 KYMCO Racing S 150 blue & black"
+   },
+   "vi": {
+    "title": "KYMCO Racing S 150 xanh phối đen 2019"
+   }
+  }
+ },
+ {
   "id": "ndx-6206",
   "title": "2021 山葉 YAMAHA JOG 125 白黑",
   "year": 2021,

@@ -248,68 +248,6 @@
   "createdAt": 1797905250392
  },
  {
-  "id": "mxb-2193",
-  "title": "2019 光陽 KYMCO Racing S 150 藍黑",
-  "brand": "光陽 KYMCO",
-  "model": "Racing S 150",
-  "category": "速克達",
-  "condition": "二手",
-  "year": 2019,
-  "mileage": 22674,
-  "cc": "150 cc",
-  "color": "藍黑",
-  "price": 38000,
-  "status": "在售",
-  "desc": "2019 年的 Racing S 150，里程 22,674 公里。雷霆 S 150，運動化車架加上 150cc 動力，加速有力，藍黑配色很搶眼。全車照片都在這裡，歡迎來店看車試乘。",
-  "highlights": [
-   "150cc",
-   "運動化操控",
-   "藍黑配色"
-  ],
-  "tags": [
-   "雷霆S",
-   "Racing S",
-   "雷霆"
-  ],
-  "i18n": {
-   "en": {
-    "title": "2019 KYMCO Racing S 150 blue & black",
-    "brand": "KYMCO",
-    "model": "Racing S 150",
-    "color": "blue & black",
-    "desc": "2019 KYMCO Racing S 150, 22,674 km. Racing S 150: a sporty chassis with a 150cc engine, punchy acceleration and an eye-catching blue-and-black finish. Every photo of the bike is here; you are welcome to visit the shop for a look and a test ride.",
-    "highlights": [
-     "150cc engine",
-     "Sporty handling",
-     "Blue & black"
-    ]
-   },
-   "vi": {
-    "title": "KYMCO Racing S 150 xanh phối đen 2019",
-    "brand": "KYMCO",
-    "model": "Racing S 150",
-    "color": "xanh phối đen",
-    "desc": "KYMCO Racing S 150 năm 2019, đã đi 22.674 km. Racing S 150 khung thể thao cùng máy 150cc, tăng tốc mạnh, màu xanh phối đen rất nổi bật. Toàn bộ ảnh xe đều ở đây, mời bạn đến cửa hàng xem xe và chạy thử.",
-    "highlights": [
-     "Máy 150cc",
-     "Lái thể thao",
-     "Màu xanh phối đen"
-    ]
-   }
-  },
-  "photos": [
-   "photos/mxb-2193/1.jpg",
-   "photos/mxb-2193/2.jpg",
-   "photos/mxb-2193/3.jpg",
-   "photos/mxb-2193/4.jpg",
-   "photos/mxb-2193/5.jpg",
-   "photos/mxb-2193/6.jpg",
-   "photos/mxb-2193/7.jpg",
-   "photos/mxb-2193/8.jpg"
-  ],
-  "createdAt": 1797905250393
- },
- {
   "id": "nmt-1932",
   "title": "2021 光陽 KYMCO Racing S 150 ABS 白黑",
   "brand": "光陽 KYMCO",
@@ -683,68 +621,6 @@
   "createdAt": 1797903241027
  },
  {
-  "id": "ney-5078",
-  "title": "2020 光陽 KYMCO MANY 125 ABS 消光灰",
-  "brand": "光陽 KYMCO",
-  "model": "MANY 125 (NEW) ABS",
-  "category": "速克達",
-  "condition": "二手",
-  "year": 2020,
-  "mileage": 12164,
-  "cc": "125 cc",
-  "color": "消光灰",
-  "price": 48000,
-  "status": "在售",
-  "desc": "2020 年新MANY 125 ABS，里程 12,164 公里。復古圓燈造型搭配咖啡色座墊，ABS 煞車，騎起來輕巧好控制。全車照片都在這裡，歡迎來店看車試乘。",
-  "highlights": [
-   "ABS 防鎖死煞車",
-   "里程 1 萬 2 千公里",
-   "復古造型"
-  ],
-  "tags": [
-   "MANY",
-   "魅力",
-   "新MANY"
-  ],
-  "i18n": {
-   "en": {
-    "title": "2020 KYMCO MANY 125 ABS matte grey",
-    "brand": "KYMCO",
-    "model": "MANY 125 (NEW) ABS",
-    "color": "matte grey",
-    "desc": "2020 KYMCO MANY 125 (new) ABS, 12,164 km. Retro round headlight with a brown seat, ABS brakes, light and easy to handle. Every photo of the bike is here; you are welcome to visit for a look and a test ride.",
-    "highlights": [
-     "ABS brakes",
-     "Only 12,164 km",
-     "Retro styling"
-    ]
-   },
-   "vi": {
-    "title": "KYMCO MANY 125 ABS xám nhám 2020",
-    "brand": "KYMCO",
-    "model": "MANY 125 (NEW) ABS",
-    "color": "xám nhám",
-    "desc": "KYMCO MANY 125 (mới) ABS năm 2020, đã đi 12.164 km. Đèn tròn cổ điển, yên màu nâu, phanh ABS, nhẹ và dễ điều khiển. Ảnh xe đầy đủ ở đây, mời bạn ghé cửa hàng xem và chạy thử.",
-    "highlights": [
-     "Phanh ABS",
-     "Mới đi 12.164 km",
-     "Kiểu dáng cổ điển"
-    ]
-   }
-  },
-  "photos": [
-   "photos/ney-5078/1.jpg",
-   "photos/ney-5078/2.jpg",
-   "photos/ney-5078/3.jpg",
-   "photos/ney-5078/4.jpg",
-   "photos/ney-5078/5.jpg",
-   "photos/ney-5078/6.jpg",
-   "photos/ney-5078/7.jpg",
-   "photos/ney-5078/8.jpg"
-  ],
-  "createdAt": 1797903241028
- },
- {
   "id": "nye-1553",
   "title": "2024 山葉 YAMAHA 勁戰6.5代 125 TCS 銀灰",
   "brand": "山葉 YAMAHA",
@@ -806,68 +682,6 @@
    "photos/nye-1553/8.jpg"
   ],
   "createdAt": 1797903241029
- },
- {
-  "id": "ply-7531",
-  "title": "2018 光陽 KYMCO 雷霆S 150 白黑",
-  "brand": "光陽 KYMCO",
-  "model": "雷霆S 150 Racing S",
-  "category": "速克達",
-  "condition": "二手",
-  "year": 2018,
-  "mileage": 37286,
-  "cc": "150 cc",
-  "color": "白黑",
-  "price": 45000,
-  "status": "在售",
-  "desc": "2018 年光陽雷霆S 150（Racing S），里程 37,286 公里。150 cc 白牌，加速有力、市區郊區都好騎，金色輪框搭配改裝排氣管，外型帥氣。全車照片都在這裡，歡迎來店看車試乘。",
-  "highlights": [
-   "150 cc 動力充足",
-   "金色輪框",
-   "改裝排氣管"
-  ],
-  "tags": [
-   "雷霆S",
-   "Racing S",
-   "雷霆"
-  ],
-  "i18n": {
-   "en": {
-    "title": "2018 KYMCO Racing S 150 white & black",
-    "brand": "KYMCO",
-    "model": "Racing S 150",
-    "color": "white & black",
-    "desc": "2018 KYMCO Racing S 150, 37,286 km. A 150 cc white-plate scooter with strong acceleration, easy to ride in town and out; gold wheels and an aftermarket exhaust give it a sharp look. Every photo of the bike is here; you are welcome to visit for a look and a test ride.",
-    "highlights": [
-     "Punchy 150 cc engine",
-     "Gold wheels",
-     "Aftermarket exhaust"
-    ]
-   },
-   "vi": {
-    "title": "KYMCO Racing S 150 trắng phối đen 2018",
-    "brand": "KYMCO",
-    "model": "Racing S 150",
-    "color": "trắng phối đen",
-    "desc": "KYMCO Racing S 150 năm 2018, đã đi 37.286 km. Xe 150 cc biển trắng, tăng tốc mạnh, đi phố hay ngoại ô đều dễ chạy; mâm vàng và pô độ, dáng đẹp. Ảnh xe đầy đủ ở đây, mời bạn ghé cửa hàng xem và chạy thử.",
-    "highlights": [
-     "Máy 150 cc khỏe",
-     "Mâm vàng",
-     "Pô độ"
-    ]
-   }
-  },
-  "photos": [
-   "photos/ply-7531/1.jpg",
-   "photos/ply-7531/2.jpg",
-   "photos/ply-7531/3.jpg",
-   "photos/ply-7531/4.jpg",
-   "photos/ply-7531/5.jpg",
-   "photos/ply-7531/6.jpg",
-   "photos/ply-7531/7.jpg",
-   "photos/ply-7531/8.jpg"
-  ],
-  "createdAt": 1797483559229
  },
  {
   "id": "nng-8389",
