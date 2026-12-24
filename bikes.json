@@ -2617,57 +2617,6 @@
   }
  },
  {
-  "id": "mgm-0865",
-  "title": "2016 光陽 KYMCO MANY 110 白色",
-  "brand": "光陽 KYMCO",
-  "model": "MANY 110",
-  "category": "速克達",
-  "condition": "二手",
-  "year": 2016,
-  "mileage": 15318,
-  "cc": "110 cc",
-  "color": "白色",
-  "price": 34000,
-  "status": "在售",
-  "desc": "2016 年光陽 MANY 110，里程 15,318 公里。復古圓潤的造型、車身小巧好停車，是很受歡迎的代步車款。白色車身，全車照片都在這裡，歡迎來店看車試乘。",
-  "highlights": [
-   "復古造型，好停好騎"
-  ],
-  "photos": [
-   "photos/mgm-0865/1.jpg",
-   "photos/mgm-0865/2.jpg",
-   "photos/mgm-0865/3.jpg",
-   "photos/mgm-0865/4.jpg",
-   "photos/mgm-0865/5.jpg",
-   "photos/mgm-0865/6.jpg",
-   "photos/mgm-0865/7.jpg",
-   "photos/mgm-0865/8.jpg"
-  ],
-  "createdAt": 1796547053117,
-  "i18n": {
-   "en": {
-    "title": "2016 KYMCO MANY 110 White",
-    "brand": "KYMCO",
-    "model": "MANY 110",
-    "color": "white",
-    "desc": "2016 KYMCO MANY 110, 15,318 km. Rounded retro styling and a compact body that is easy to park make it a very popular everyday scooter. Colour: white. Every photo of the bike is here; you are welcome to visit the shop for a look and a test ride.",
-    "highlights": [
-     "Retro look, easy to ride and park"
-    ]
-   },
-   "vi": {
-    "title": "KYMCO MANY 110 trắng 2016",
-    "brand": "KYMCO",
-    "model": "MANY 110",
-    "color": "trắng",
-    "desc": "KYMCO MANY 110 năm 2016, đã đi 15.318 km. Kiểu dáng cổ điển tròn trịa, thân xe nhỏ gọn dễ đậu, là mẫu xe đi lại rất được ưa chuộng. Màu trắng. Toàn bộ ảnh xe đều ở đây, mời bạn đến cửa hàng xem xe và chạy thử.",
-    "highlights": [
-     "Dáng cổ điển, dễ chạy dễ đậu"
-    ]
-   }
-  }
- },
- {
   "id": "nxz-3102",
   "title": "2024 三陽 SYM CLBCU 125 CBS 薄荷綠",
   "brand": "三陽 SYM",

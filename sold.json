@@ -1,5 +1,20 @@
 [
  {
+  "id": "mgm-0865",
+  "title": "2016 光陽 KYMCO MANY 110 白色",
+  "year": 2016,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/mgm-0865.jpg",
+  "i18n": {
+   "en": {
+    "title": "2016 KYMCO MANY 110 White"
+   },
+   "vi": {
+    "title": "KYMCO MANY 110 trắng 2016"
+   }
+  }
+ },
+ {
   "id": "ply-7531",
   "title": "2018 光陽 KYMCO 雷霆S 150 白黑",
   "year": 2018,
