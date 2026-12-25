@@ -1,5 +1,65 @@
 [
  {
+  "id": "npf-6953",
+  "title": "2022 三陽 SYM Fiddle LT 115 白",
+  "year": 2022,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/npf-6953.jpg",
+  "i18n": {
+   "en": {
+    "title": "2022 SYM Fiddle LT 115 white"
+   },
+   "vi": {
+    "title": "SYM Fiddle LT 115 trắng 2022"
+   }
+  }
+ },
+ {
+  "id": "emx-9087",
+  "title": "2020 Gogoro 3 灰",
+  "year": 2020,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/emx-9087.jpg",
+  "i18n": {
+   "en": {
+    "title": "2020 Gogoro 3 grey"
+   },
+   "vi": {
+    "title": "Gogoro 3 xám 2020"
+   }
+  }
+ },
+ {
+  "id": "aem-9089",
+  "title": "2014 光陽 KYMCO Racing 150 藍",
+  "year": 2014,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/aem-9089.jpg",
+  "i18n": {
+   "en": {
+    "title": "2014 KYMCO Racing 150 blue"
+   },
+   "vi": {
+    "title": "KYMCO Racing 150 xanh dương 2014"
+   }
+  }
+ },
+ {
+  "id": "233-kwq",
+  "title": "2013 山葉 YAMAHA 勁戰三代 125 改裝車 消光黑",
+  "year": 2013,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/233-kwq.jpg",
+  "i18n": {
+   "en": {
+    "title": "2013 YAMAHA Cygnus-X Gen 3 125 (modified) Matte Black"
+   },
+   "vi": {
+    "title": "YAMAHA Cygnus-X đời 3 125 (đã độ) đen nhám 2013"
+   }
+  }
+ },
+ {
   "id": "mgm-0865",
   "title": "2016 光陽 KYMCO MANY 110 白色",
   "year": 2016,
