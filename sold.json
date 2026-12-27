@@ -1,5 +1,80 @@
 [
  {
+  "id": "668-gpm",
+  "title": "2011 山葉 YAMAHA RS Zero 100 白",
+  "year": 2011,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/668-gpm.jpg",
+  "i18n": {
+   "en": {
+    "title": "2011 YAMAHA RS Zero 100 white"
+   },
+   "vi": {
+    "title": "YAMAHA RS Zero 100 trắng 2011"
+   }
+  }
+ },
+ {
+  "id": "emt-0282",
+  "title": "2018 Gogoro 2 Plus 鈦灰",
+  "year": 2018,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/emt-0282.jpg",
+  "i18n": {
+   "en": {
+    "title": "2018 Gogoro 2 Plus titanium grey"
+   },
+   "vi": {
+    "title": "Gogoro 2 Plus xám titan 2018"
+   }
+  }
+ },
+ {
+  "id": "mqy-8162",
+  "title": "2019 光陽 KYMCO MANY 125 白",
+  "year": 2019,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/mqy-8162.jpg",
+  "i18n": {
+   "en": {
+    "title": "2019 KYMCO MANY 125 white"
+   },
+   "vi": {
+    "title": "KYMCO MANY 125 trắng 2019"
+   }
+  }
+ },
+ {
+  "id": "nye-1553",
+  "title": "2024 山葉 YAMAHA 勁戰6.5代 125 TCS 銀灰",
+  "year": 2024,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/nye-1553.jpg",
+  "i18n": {
+   "en": {
+    "title": "2024 YAMAHA Cygnus Gryphus (6.5 gen) 125 TCS silver-grey"
+   },
+   "vi": {
+    "title": "YAMAHA Cygnus 6.5 125 TCS bạc xám 2024"
+   }
+  }
+ },
+ {
+  "id": "lad-1673",
+  "title": "2015 貝納利 Benelli TNT 300 紅黑",
+  "year": 2015,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/lad-1673.jpg",
+  "i18n": {
+   "en": {
+    "title": "2015 Benelli TNT 300 red & black"
+   },
+   "vi": {
+    "title": "Benelli TNT 300 đỏ đen 2015"
+   }
+  }
+ },
+ {
   "id": "npf-6953",
   "title": "2022 三陽 SYM Fiddle LT 115 白",
   "year": 2022,
