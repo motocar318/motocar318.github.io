@@ -1,5 +1,67 @@
 [
  {
+  "id": "njt-3379",
+  "title": "2021 山葉 YAMAHA FORCE 2.0 155 TCS 消光黑",
+  "brand": "山葉 YAMAHA",
+  "model": "FORCE 2.0 155 TCS",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2021,
+  "mileage": 10158,
+  "cc": "155 cc",
+  "color": "消光黑",
+  "price": 58000,
+  "status": "在售",
+  "desc": "2021 年山葉 FORCE 2.0 155 TCS，里程只有 10,158 公里。消光黑車身配橘色飾條，外型銳利有個性；155cc 動力充足，TCS 循跡控制系統讓濕滑路面起步更穩。低里程的 FORCE 2.0，喜歡運動風大羊的朋友別錯過。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "里程僅 1 萬公里",
+   "TCS 循跡控制系統",
+   "消光黑配橘色飾條"
+  ],
+  "photos": [
+   "photos/njt-3379/1.jpg",
+   "photos/njt-3379/2.jpg",
+   "photos/njt-3379/3.jpg",
+   "photos/njt-3379/4.jpg",
+   "photos/njt-3379/5.jpg",
+   "photos/njt-3379/6.jpg",
+   "photos/njt-3379/7.jpg",
+   "photos/njt-3379/8.jpg"
+  ],
+  "createdAt": 1798383919168,
+  "i18n": {
+   "en": {
+    "title": "2021 YAMAHA FORCE 2.0 155 TCS Matte Black",
+    "brand": "YAMAHA",
+    "model": "FORCE 2.0 155 TCS",
+    "color": "matte black",
+    "desc": "2021 YAMAHA FORCE 2.0 155 TCS with only 10,158 km. Matte black with orange accents for a sharp, bold look; the 155cc engine has plenty of power, and TCS traction control helps on slippery starts. A low-mileage FORCE 2.0 for anyone who likes a sporty maxi-scooter. All photos are here — come by to see it and take a test ride.",
+    "highlights": [
+     "Only about 10,000 km",
+     "TCS traction control",
+     "Matte black with orange accents"
+    ]
+   },
+   "vi": {
+    "title": "YAMAHA FORCE 2.0 155 TCS đen nhám 2021",
+    "brand": "YAMAHA",
+    "model": "FORCE 2.0 155 TCS",
+    "color": "đen nhám",
+    "desc": "YAMAHA FORCE 2.0 155 TCS năm 2021, mới đi 10.158 km. Thân đen nhám phối viền cam, dáng sắc nét cá tính; máy 155cc mạnh mẽ, hệ thống kiểm soát lực kéo TCS giúp khởi hành ổn định trên đường trơn. FORCE 2.0 đi ít, ai thích xe tay ga thể thao đừng bỏ lỡ. Toàn bộ ảnh xe ở đây, mời bạn ghé cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Chỉ khoảng 10.000 km",
+     "Kiểm soát lực kéo TCS",
+     "Đen nhám phối viền cam"
+    ]
+   }
+  },
+  "tags": [
+   "FORCE",
+   "FORCE2.0",
+   "大羊"
+  ]
+ },
+ {
   "id": "pah-2856",
   "title": "2025 三陽 SYM Fiddle DX 158 ABS 黑",
   "brand": "三陽 SYM",
