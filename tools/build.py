@@ -5,7 +5,12 @@
 - sold.json is the "recently sold" list shown under the stock grid.
 """
 import json, pathlib
+
 root = pathlib.Path(__file__).resolve().parent.parent
+try:  # 先替新照片加上浮水印，縮圖再從加好浮水印的照片產生
+    import sys as _s; _s.path.insert(0, str(root / "tools")); import watermark as _wm; _wm.main()
+except ImportError:
+    pass
 bikes = json.loads((root / "bikes.json").read_text(encoding="utf-8"))
 sold_file = root / "sold.json"
 sold = json.loads(sold_file.read_text(encoding="utf-8")) if sold_file.exists() else []
