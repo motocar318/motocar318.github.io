@@ -41,11 +41,6 @@ button{cursor:pointer}
 .scroll{overflow-x:auto}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-/* 防複製 */
-body{-webkit-user-select:none;user-select:none}
-input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:text}
-img{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;pointer-events:auto}
-.cpy{font-size:12px;opacity:.7;margin-top:4px}
 </style>
 </head>
 <body>
@@ -387,7 +382,7 @@ footer{padding:20px max(5vw,16px);color:var(--mute);font-size:14px;text-align:ce
   </form>
  </div>
 </div></section>
-<footer>車輛寶庫 MOTOCAR · BEN &amp; JUN · <span data-i18n="addr">新北市土城區中央路一段318巷2號</span> · LINE @381zscej<div class="cpy">© 車輛寶庫 MOTOCAR 版權所有，網站照片與文字未經同意請勿轉載使用。</div></footer>
+<footer>車輛寶庫 MOTOCAR · BEN &amp; JUN · <span data-i18n="addr">新北市土城區中央路一段318巷2號</span> · LINE @381zscej</footer>
 
 <style>
 dialog{border:0;border-radius:16px;padding:0;width:min(980px,calc(100% - 24px));max-height:calc(100% - 24px);background:var(--card);color:var(--ink)}
@@ -869,25 +864,6 @@ applyLang();setSell();$('#lang').addEventListener('click',()=>setTimeout(setSell
  document.addEventListener('keydown',e=>{if(e.key==='Escape')open(false)});
  document.getElementById('lang')?.addEventListener('click',()=>setTimeout(draw,0));
  draw();
-})();
-</script>
-<script>
-/* 防複製：圖片不能右鍵／長按另存／拖曳，複製文字會自動附上出處 */
-(()=>{
- const ed=t=>t&&t.closest&&t.closest('input,textarea,select,[contenteditable]');
- document.addEventListener('contextmenu',e=>{if(!ed(e.target))e.preventDefault()});
- document.addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault()});
- document.addEventListener('selectstart',e=>{if(!ed(e.target))e.preventDefault()});
- document.addEventListener('copy',e=>{
-  if(ed(e.target))return;
-  const t=String(getSelection()||'');
-  e.preventDefault();
-  e.clipboardData.setData('text/plain',(t?t+'\n\n':'')+'— 資料來源：車輛寶庫 MOTOCAR https://motocar318.github.io/ （未經同意請勿轉載）');
- });
- document.addEventListener('keydown',e=>{
-  const k=(e.key||'').toLowerCase();
-  if((e.ctrlKey||e.metaKey)&&(k==='s'||k==='u'))e.preventDefault();
- });
 })();
 </script>
 </body>
