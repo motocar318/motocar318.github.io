@@ -1,5 +1,50 @@
 [
  {
+  "id": "nfr-8337",
+  "title": "2020 山葉 YAMAHA 勁戰六代 125 ABS 白",
+  "year": 2020,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/nfr-8337.jpg",
+  "i18n": {
+   "en": {
+    "title": "2020 YAMAHA Cygnus Gryphus gen 6 125 ABS white"
+   },
+   "vi": {
+    "title": "YAMAHA Cygnus Gryphus đời 6 125 ABS trắng 2020"
+   }
+  }
+ },
+ {
+  "id": "513-cwj",
+  "title": "2008 山葉 YAMAHA CUXI 100 白色",
+  "year": 2008,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/513-cwj.jpg",
+  "i18n": {
+   "en": {
+    "title": "2008 YAMAHA CUXI 100 White"
+   },
+   "vi": {
+    "title": "YAMAHA CUXI 100 trắng 2008"
+   }
+  }
+ },
+ {
+  "id": "ncx-8982",
+  "title": "2020 三陽 SYM Fiddle 125 ABS 黑玫瑰金",
+  "year": 2020,
+  "soldAt": "2026-12",
+  "thumb": "photos/sold/ncx-8982.jpg",
+  "i18n": {
+   "en": {
+    "title": "2020 SYM Fiddle 125 ABS Black & Rose Gold"
+   },
+   "vi": {
+    "title": "SYM Fiddle 125 ABS đen vàng hồng 2020"
+   }
+  }
+ },
+ {
   "id": "668-gpm",
   "title": "2011 山葉 YAMAHA RS Zero 100 白",
   "year": 2011,

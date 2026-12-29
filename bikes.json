@@ -1,5 +1,305 @@
 [
  {
+  "id": "nlq-5550",
+  "title": "2021 山葉 YAMAHA YZF-R15 V3 灰色",
+  "brand": "山葉 YAMAHA",
+  "model": "YZF-R15 V3",
+  "category": "檔車",
+  "condition": "二手",
+  "year": 2021,
+  "mileage": 21672,
+  "cc": "155 cc",
+  "color": "灰色",
+  "price": 60000,
+  "status": "在售",
+  "desc": "2021 年山葉 YZF-R15 V3，里程 21,672 公里。灰色車身配螢光黃輪框，全罩式跑車外型很搶眼；155cc 水冷引擎、手排檔車，騎起來有操控樂趣。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "全罩式跑車外型",
+   "155cc 水冷引擎",
+   "螢光黃輪框"
+  ],
+  "photos": [
+   "photos/nlq-5550/1.jpg",
+   "photos/nlq-5550/2.jpg",
+   "photos/nlq-5550/3.jpg",
+   "photos/nlq-5550/4.jpg",
+   "photos/nlq-5550/5.jpg",
+   "photos/nlq-5550/6.jpg"
+  ],
+  "createdAt": 1798508981425,
+  "i18n": {
+   "en": {
+    "title": "2021 YAMAHA YZF-R15 V3 Gray",
+    "brand": "YAMAHA",
+    "model": "YZF-R15 V3",
+    "color": "gray",
+    "desc": "2021 YAMAHA YZF-R15 V3 with 21,672 km. Gray bodywork with fluorescent yellow wheels and a full-fairing sport look; the 155cc liquid-cooled engine and manual gearbox make it fun to ride. All photos are here — come by to see it and take a test ride.",
+    "highlights": [
+     "Full-fairing sport look",
+     "155cc liquid-cooled engine",
+     "Fluorescent yellow wheels"
+    ]
+   },
+   "vi": {
+    "title": "YAMAHA YZF-R15 V3 xám 2021",
+    "brand": "YAMAHA",
+    "model": "YZF-R15 V3",
+    "color": "xám",
+    "desc": "YAMAHA YZF-R15 V3 năm 2021, đã đi 21.672 km. Thân xám phối mâm vàng huỳnh quang, dáng sport full-fairing nổi bật; động cơ 155cc làm mát bằng dung dịch, xe số tay, chạy rất phấn khích. Toàn bộ ảnh xe ở đây, mời bạn ghé cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Dáng sport full-fairing",
+     "Động cơ 155cc làm mát bằng dung dịch",
+     "Mâm vàng huỳnh quang"
+    ]
+   }
+  },
+  "tags": [
+   "R15",
+   "R15V3",
+   "YZF-R15"
+  ]
+ },
+ {
+  "id": "nuk-3599",
+  "title": "2025 光陽 KYMCO RTS R 165 TCS 紅黑",
+  "brand": "光陽 KYMCO",
+  "model": "RTS R 165 TCS",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2025,
+  "mileage": 11176,
+  "cc": "165 cc",
+  "color": "紅黑",
+  "price": 78000,
+  "status": "在售",
+  "desc": "2025 年光陽 RTS R 165 TCS，里程只有 11,176 公里。紅黑配色運動感十足，165cc 動力有力，TCS 循跡控制讓起步更穩；車齡新，想要大排氣量運動速克達的朋友可以來看。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "2025 年出廠，車齡新",
+   "TCS 循跡控制系統",
+   "165cc 大排氣量"
+  ],
+  "photos": [
+   "photos/nuk-3599/1.jpg",
+   "photos/nuk-3599/2.jpg",
+   "photos/nuk-3599/3.jpg",
+   "photos/nuk-3599/4.jpg",
+   "photos/nuk-3599/5.jpg",
+   "photos/nuk-3599/6.jpg",
+   "photos/nuk-3599/7.jpg",
+   "photos/nuk-3599/8.jpg"
+  ],
+  "createdAt": 1798508981424,
+  "i18n": {
+   "en": {
+    "title": "2025 KYMCO RTS R 165 TCS Red/Black",
+    "brand": "KYMCO",
+    "model": "RTS R 165 TCS",
+    "color": "red/black",
+    "desc": "2025 KYMCO RTS R 165 TCS with only 11,176 km. Sporty red and black paint, a strong 165cc engine, and TCS traction control for steadier starts. A nearly new big sport scooter. All photos are here — come by to see it and take a test ride.",
+    "highlights": [
+     "2025 model, nearly new",
+     "TCS traction control",
+     "165cc engine"
+    ]
+   },
+   "vi": {
+    "title": "KYMCO RTS R 165 TCS đỏ đen 2025",
+    "brand": "KYMCO",
+    "model": "RTS R 165 TCS",
+    "color": "đỏ đen",
+    "desc": "KYMCO RTS R 165 TCS năm 2025, mới đi 11.176 km. Phối màu đỏ đen thể thao, động cơ 165cc mạnh mẽ, kiểm soát lực kéo TCS giúp khởi hành ổn định. Xe gần như mới. Toàn bộ ảnh xe ở đây, mời bạn ghé cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Đời 2025, xe còn mới",
+     "Kiểm soát lực kéo TCS",
+     "Động cơ 165cc"
+    ]
+   }
+  },
+  "tags": [
+   "RTS",
+   "RTSR",
+   "RTS R 165"
+  ]
+ },
+ {
+  "id": "mwu-1835",
+  "title": "2019 三陽 SYM FNX BT 125 白黑",
+  "brand": "三陽 SYM",
+  "model": "FNX BT 125",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2019,
+  "mileage": 26127,
+  "cc": "125 cc",
+  "color": "白黑",
+  "price": 36000,
+  "status": "在售",
+  "desc": "2019 年三陽 FNX BT 125，里程 26,127 公里。白黑配色、運動化外型，動力表現好，平日通勤、假日出遊都適合。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "運動化外型",
+   "白黑配色"
+  ],
+  "photos": [
+   "photos/mwu-1835/1.jpg",
+   "photos/mwu-1835/2.jpg",
+   "photos/mwu-1835/3.jpg",
+   "photos/mwu-1835/4.jpg",
+   "photos/mwu-1835/5.jpg",
+   "photos/mwu-1835/6.jpg",
+   "photos/mwu-1835/7.jpg",
+   "photos/mwu-1835/8.jpg"
+  ],
+  "createdAt": 1798508981423,
+  "i18n": {
+   "en": {
+    "title": "2019 SYM FNX BT 125 White/Black",
+    "brand": "SYM",
+    "model": "FNX BT 125",
+    "color": "white/black",
+    "desc": "2019 SYM FNX BT 125 with 26,127 km. White and black with a sporty look and good performance — great for commuting and weekend rides. All photos are here — come by to see it and take a test ride.",
+    "highlights": [
+     "Sporty look",
+     "White/black paint"
+    ]
+   },
+   "vi": {
+    "title": "SYM FNX BT 125 trắng đen 2019",
+    "brand": "SYM",
+    "model": "FNX BT 125",
+    "color": "trắng đen",
+    "desc": "SYM FNX BT 125 năm 2019, đã đi 26.127 km. Phối màu trắng đen, dáng thể thao, động cơ khỏe, đi làm hằng ngày hay đi chơi cuối tuần đều hợp. Toàn bộ ảnh xe ở đây, mời bạn ghé cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Dáng thể thao",
+     "Phối màu trắng đen"
+    ]
+   }
+  },
+  "tags": [
+   "FNX"
+  ]
+ },
+ {
+  "id": "many125-2020",
+  "title": "2020 光陽 KYMCO MANY 125 ABS（NEW） 白色",
+  "brand": "光陽 KYMCO",
+  "model": "MANY 125 ABS（NEW）",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2020,
+  "mileage": 19329,
+  "cc": "125 cc",
+  "color": "白色",
+  "price": 48000,
+  "status": "在售",
+  "desc": "2020 年光陽 新 MANY 125 ABS，里程 19,329 公里。復古圓潤的造型、車身小巧好停車，有 ABS 防鎖死煞車；白色車身，是很受歡迎的代步車款。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "ABS 防鎖死煞車",
+   "復古造型，好停好騎"
+  ],
+  "photos": [
+   "photos/many125-2020/1.jpg",
+   "photos/many125-2020/2.jpg",
+   "photos/many125-2020/3.jpg",
+   "photos/many125-2020/4.jpg",
+   "photos/many125-2020/5.jpg",
+   "photos/many125-2020/6.jpg",
+   "photos/many125-2020/7.jpg",
+   "photos/many125-2020/8.jpg"
+  ],
+  "createdAt": 1798508981422,
+  "i18n": {
+   "en": {
+    "title": "2020 KYMCO MANY 125 ABS (NEW) White",
+    "brand": "KYMCO",
+    "model": "MANY 125 ABS (NEW)",
+    "color": "white",
+    "desc": "2020 KYMCO new MANY 125 ABS with 19,329 km. Cute retro styling, compact and easy to park, with ABS brakes. A very popular everyday scooter in white. All photos are here — come by to see it and take a test ride.",
+    "highlights": [
+     "ABS brakes",
+     "Retro style, easy to park"
+    ]
+   },
+   "vi": {
+    "title": "KYMCO MANY 125 ABS (NEW) trắng 2020",
+    "brand": "KYMCO",
+    "model": "MANY 125 ABS (NEW)",
+    "color": "trắng",
+    "desc": "KYMCO MANY 125 ABS đời mới năm 2020, đã đi 19.329 km. Dáng cổ điển dễ thương, nhỏ gọn dễ đậu xe, có phanh ABS; màu trắng, mẫu xe rất được ưa chuộng. Toàn bộ ảnh xe ở đây, mời bạn ghé cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Phanh ABS",
+     "Dáng cổ điển, dễ đậu xe"
+    ]
+   }
+  },
+  "tags": [
+   "MANY",
+   "魅力",
+   "新魅力"
+  ]
+ },
+ {
+  "id": "pel-0185",
+  "title": "2025 山葉 YAMAHA 勁戰六代 125 UBS 消光黑",
+  "brand": "山葉 YAMAHA",
+  "model": "勁戰六代 125 UBS",
+  "category": "速克達",
+  "condition": "二手",
+  "year": 2025,
+  "mileage": 7164,
+  "cc": "125 cc",
+  "color": "消光黑",
+  "price": 68000,
+  "status": "在售",
+  "desc": "2025 年山葉 勁戰六代 125 UBS，里程只有 7,164 公里。消光黑車身低調帥氣，勁戰車系人氣高、零件好找，UBS 連動煞車；車齡新、里程低。全車照片都在這裡，歡迎來店看車試乘。",
+  "highlights": [
+   "2025 年出廠，里程僅 7,164 公里",
+   "UBS 連動煞車",
+   "經典勁戰車系，零件好找"
+  ],
+  "photos": [
+   "photos/pel-0185/1.jpg",
+   "photos/pel-0185/2.jpg",
+   "photos/pel-0185/3.jpg",
+   "photos/pel-0185/4.jpg",
+   "photos/pel-0185/5.jpg",
+   "photos/pel-0185/6.jpg",
+   "photos/pel-0185/7.jpg",
+   "photos/pel-0185/8.jpg"
+  ],
+  "createdAt": 1798508981421,
+  "i18n": {
+   "en": {
+    "title": "2025 YAMAHA Cygnus Gryphus (6th gen) 125 UBS Matte Black",
+    "brand": "YAMAHA",
+    "model": "勁戰六代 125 UBS",
+    "color": "matte black",
+    "desc": "2025 YAMAHA Cygnus Gryphus 6th gen 125 UBS with only 7,164 km. Matte black and sharp; a hugely popular model with easy-to-find parts and UBS linked brakes. Nearly new, low mileage. All photos are here — come by to see it and take a test ride.",
+    "highlights": [
+     "2025 model, only 7,164 km",
+     "UBS linked brakes",
+     "Popular model, parts easy to find"
+    ]
+   },
+   "vi": {
+    "title": "YAMAHA Cygnus Gryphus thế hệ 6 125 UBS đen nhám 2025",
+    "brand": "YAMAHA",
+    "model": "勁戰六代 125 UBS",
+    "color": "đen nhám",
+    "desc": "YAMAHA Cygnus Gryphus thế hệ 6 125 UBS năm 2025, mới đi 7.164 km. Thân đen nhám ngầu, dòng xe rất phổ biến, phụ tùng dễ tìm, phanh liên hợp UBS. Xe mới, đi ít. Toàn bộ ảnh xe ở đây, mời bạn ghé cửa hàng xem xe và chạy thử.",
+    "highlights": [
+     "Đời 2025, chỉ 7.164 km",
+     "Phanh liên hợp UBS",
+     "Dòng xe phổ biến, phụ tùng dễ tìm"
+    ]
+   }
+  },
+  "tags": [
+   "勁戰",
+   "六代戰",
+   "勁戰六代"
+  ]
+ },
+ {
   "id": "njt-3379",
   "title": "2021 山葉 YAMAHA FORCE 2.0 155 TCS 消光黑",
   "brand": "山葉 YAMAHA",
@@ -862,68 +1162,6 @@
   }
  },
  {
-  "id": "nfr-8337",
-  "title": "2020 山葉 YAMAHA 勁戰六代 125 ABS 白",
-  "brand": "山葉 YAMAHA",
-  "model": "勁戰六代 125 ABS",
-  "category": "速克達",
-  "condition": "二手",
-  "year": 2020,
-  "mileage": 21774,
-  "cc": "125 cc",
-  "color": "白",
-  "price": 56000,
-  "status": "在售",
-  "desc": "2020 年山葉勁戰六代 125 ABS，里程 21,774 公里。水冷引擎、ABS 煞車、新世代銳利造型，白色車身很亮眼。",
-  "highlights": [
-   "勁戰六代 ABS",
-   "里程 2 萬 1",
-   "白色新世代造型"
-  ],
-  "photos": [
-   "photos/nfr-8337/1.jpg",
-   "photos/nfr-8337/2.jpg",
-   "photos/nfr-8337/3.jpg",
-   "photos/nfr-8337/4.jpg",
-   "photos/nfr-8337/5.jpg",
-   "photos/nfr-8337/6.jpg",
-   "photos/nfr-8337/7.jpg",
-   "photos/nfr-8337/8.jpg"
-  ],
-  "createdAt": 1797139381318,
-  "tags": [
-   "勁戰6",
-   "六代戰",
-   "勁戰"
-  ],
-  "i18n": {
-   "en": {
-    "title": "2020 YAMAHA Cygnus Gryphus gen 6 125 ABS white",
-    "brand": "YAMAHA",
-    "model": "Cygnus Gryphus gen 6 125 ABS",
-    "color": "white",
-    "desc": "2020 YAMAHA Cygnus Gryphus (gen 6) 125 ABS, 21,774 km. Liquid-cooled engine, ABS and sharp new-gen styling in eye-catching white.",
-    "highlights": [
-     "Cygnus Gryphus (gen 6) ABS",
-     "21,000 km",
-     "New-gen styling in white"
-    ]
-   },
-   "vi": {
-    "title": "YAMAHA Cygnus Gryphus đời 6 125 ABS trắng 2020",
-    "brand": "YAMAHA",
-    "model": "Cygnus Gryphus đời 6 125 ABS",
-    "color": "trắng",
-    "desc": "YAMAHA Cygnus Gryphus đời 6 125 ABS năm 2020, đã đi 21.774 km. Máy làm mát bằng nước, phanh ABS, dáng mới sắc nét màu trắng nổi bật.",
-    "highlights": [
-     "Cygnus Gryphus đời 6 ABS",
-     "Đã đi 2,1 vạn km",
-     "Dáng mới màu trắng"
-    ]
-   }
-  }
- },
- {
   "id": "nvw-8586",
   "title": "2024 三陽 SYM JET SL+ 158 TCS 白黑",
   "brand": "三陽 SYM",
@@ -1356,69 +1594,6 @@
    "勁戰5",
    "五代戰",
    "勁戰"
-  ]
- },
- {
-  "id": "ncx-8982",
-  "title": "2020 三陽 SYM Fiddle 125 ABS 黑玫瑰金",
-  "brand": "三陽 SYM",
-  "model": "Fiddle 125 ABS",
-  "category": "速克達",
-  "condition": "二手",
-  "year": 2020,
-  "mileage": 14314,
-  "cc": "125 cc",
-  "color": "黑玫瑰金",
-  "price": 46000,
-  "status": "在售",
-  "desc": "2020 年三陽 Fiddle 125 ABS，里程只有 14,314 公里。復古圓潤的外型配黑色車身與玫瑰金點綴，質感很好；ABS 防鎖死煞車騎起來更安心，車身輕巧好上手，通勤代步很合適。",
-  "highlights": [
-   "里程僅 1 萬 4 千公里",
-   "ABS 防鎖死煞車",
-   "復古造型，黑色配玫瑰金",
-   "車身輕巧好操控"
-  ],
-  "photos": [
-   "photos/ncx-8982/1.jpg",
-   "photos/ncx-8982/2.jpg",
-   "photos/ncx-8982/3.jpg",
-   "photos/ncx-8982/4.jpg",
-   "photos/ncx-8982/5.jpg",
-   "photos/ncx-8982/6.jpg",
-   "photos/ncx-8982/7.jpg",
-   "photos/ncx-8982/8.jpg"
-  ],
-  "createdAt": 1796835717447,
-  "i18n": {
-   "en": {
-    "title": "2020 SYM Fiddle 125 ABS Black & Rose Gold",
-    "brand": "SYM",
-    "model": "Fiddle 125 ABS",
-    "color": "black & rose gold",
-    "desc": "2020 SYM Fiddle 125 ABS with only 14,314 km. Rounded retro look in black with rose-gold accents; ABS brakes for extra confidence. Light and easy to ride, ideal for commuting.",
-    "highlights": [
-     "Only 14,000 km",
-     "ABS anti-lock brakes",
-     "Retro styling, black & rose gold",
-     "Light and easy to handle"
-    ]
-   },
-   "vi": {
-    "title": "SYM Fiddle 125 ABS đen vàng hồng 2020",
-    "brand": "SYM",
-    "model": "Fiddle 125 ABS",
-    "color": "đen phối vàng hồng",
-    "desc": "SYM Fiddle 125 ABS năm 2020, mới đi 14.314 km. Kiểu dáng cổ điển tròn trịa, thân đen điểm vàng hồng rất sang; phanh ABS chạy yên tâm hơn. Xe nhẹ, dễ chạy, rất hợp để đi làm.",
-    "highlights": [
-     "Chỉ đi 1 vạn 4 km",
-     "Phanh chống bó cứng ABS",
-     "Kiểu cổ điển, đen phối vàng hồng",
-     "Xe nhẹ, dễ điều khiển"
-    ]
-   }
-  },
-  "tags": [
-   "Fiddle"
   ]
  },
  {
@@ -2715,67 +2890,5 @@
     ]
    }
   }
- },
- {
-  "id": "513-cwj",
-  "title": "2008 山葉 YAMAHA CUXI 100 白色",
-  "brand": "山葉 YAMAHA",
-  "model": "CUXI 100",
-  "category": "速克達",
-  "condition": "二手",
-  "year": 2008,
-  "mileage": 41533,
-  "cc": "100 cc",
-  "color": "白色",
-  "price": 20000,
-  "status": "在售",
-  "desc": "2008 年山葉 CUXI 100，里程 41,533 公里。車身輕巧、座高親民，女生或新手都好上手，日常通勤代步很方便。白色車身，全車照片都在這裡，歡迎來店看車試乘。",
-  "highlights": [
-   "車身輕巧、座高親民",
-   "預算友善",
-   "入門代步首選"
-  ],
-  "photos": [
-   "photos/513-cwj/1.jpg",
-   "photos/513-cwj/2.jpg",
-   "photos/513-cwj/3.jpg",
-   "photos/513-cwj/4.jpg",
-   "photos/513-cwj/5.jpg",
-   "photos/513-cwj/6.jpg",
-   "photos/513-cwj/7.jpg",
-   "photos/513-cwj/8.jpg"
-  ],
-  "createdAt": 1796546753117,
-  "i18n": {
-   "en": {
-    "title": "2008 YAMAHA CUXI 100 White",
-    "brand": "YAMAHA",
-    "model": "CUXI 100",
-    "color": "white",
-    "desc": "2008 YAMAHA CUXI 100, 41,533 km. A light body and friendly seat height make it easy for women and new riders, and it is very handy for daily commuting. Colour: white. Every photo of the bike is here; you are welcome to visit the shop for a look and a test ride.",
-    "highlights": [
-     "Light body, low seat",
-     "Budget friendly",
-     "Top entry-level pick"
-    ]
-   },
-   "vi": {
-    "title": "YAMAHA CUXI 100 trắng 2008",
-    "brand": "YAMAHA",
-    "model": "CUXI 100",
-    "color": "trắng",
-    "desc": "YAMAHA CUXI 100 năm 2008, đã đi 41.533 km. Thân xe nhẹ, yên thấp vừa tầm, nữ giới hay người mới tập đều dễ điều khiển, đi làm đi học hằng ngày rất tiện. Màu trắng. Toàn bộ ảnh xe đều ở đây, mời bạn đến cửa hàng xem xe và chạy thử.",
-    "highlights": [
-     "Thân nhẹ, yên thấp",
-     "Giá vừa túi tiền",
-     "Lựa chọn hàng đầu cho người mới"
-    ]
-   }
-  },
-  "tags": [
-   "QC",
-   "Q比",
-   "QC100"
-  ]
  }
 ]
